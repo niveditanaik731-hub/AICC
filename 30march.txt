@@ -1,0 +1,40 @@
+Assignement 30/03                                                                   Prompt Engineer
+
+1. Resume Prompt
+❌ Weak Prompt
+
+"Create a resume"
+
+✅ Strong Prompt
+
+"Create a professional resume for a BCA student with skills in Python, SQL, and data analysis. Include education, projects, and internships in a clean format."
+
+📊 Observation
+
+The weak prompt gives a generic output, while the strong prompt produces a detailed and structured resume.
+
+2. Business Idea Prompt
+❌ Weak Prompt
+
+"Give a business idea"
+
+✅ Strong Prompt
+
+"Suggest a low-investment business idea for college students in India, including target audience, cost, and profit potential."
+
+📊 Observation
+
+The strong prompt gives practical and realistic ideas compared to vague suggestions from the weak prompt.
+
+3. Study Plan Prompt
+❌ Weak Prompt
+
+"Make a study plan"
+
+✅ Strong Prompt
+
+"Create a 7-day study plan for learning Python basics for beginners, including daily topics, practice time, and revision."
+
+📊 Observation
+
+The strong prompt provides a clear, structured plan, while the weak prompt is too general.

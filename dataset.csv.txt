@@ -1,0 +1,6 @@
+ID,Name,Age,Score
+1,Anita,22,88
+2,Rahul,25,92
+3,Sneha,19,76
+4,Vikram,30,85
+5,Meera,28,90

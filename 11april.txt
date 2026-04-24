@@ -1,0 +1,27 @@
+### 🪜 Five Uses of Face/Object Detection
+1. **Security & Surveillance**  
+   - Detect suspicious activity in public spaces or restricted areas.  
+2. **Healthcare**  
+   - Monitor patient expressions for pain or distress in hospitals.  
+3. **Retail & Marketing**  
+   - Track customer movement and engagement with products in stores.  
+4. **Education**  
+   - Detect student attention levels during online classes.  
+5. **Smart Devices**  
+   - Enable face unlock or gesture‑based control in phones and IoT devices.  
+
+---
+
+### 🎯 Designed Solution: Smart Classroom Attention Monitor
+**Problem:** Teachers struggle to know if students are attentive in online or hybrid classes.  
+**Solution:**  
+- Use **face detection** to identify each student’s presence.  
+- Apply **object detection** to check if eyes are on screen vs. looking away.  
+- Generate an **attention score** per student.  
+- Provide teachers with a **dashboard** showing overall class engagement.  
+
+**Benefits:**  
+- Helps teachers adapt teaching pace.  
+- Encourages students to stay focused.  
+- Can be extended to detect emotions (confusion, boredom) for better feedback.  
+

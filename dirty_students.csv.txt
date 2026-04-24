@@ -1,0 +1,12 @@
+ID,Name,Age,Score
+1,Rahul,22,92
+2,Meera,23,90
+3,Vikram,24,85
+4,Sneha,,76
+5,Ravi,25,38
+6,Anita,22,88
+6,Anita,22,88
+7, Kiran ,23,70
+8,Divya,24,65
+9,Arjun,21,
+10,Pooja,22,45

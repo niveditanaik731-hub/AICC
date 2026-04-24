@@ -1,0 +1,45 @@
+assignment 19/03 Mini Project Proposal: Chatbot with Context Memory
+
+Problem Statement
+
+Many basic chatbots fail to remember previous interactions, leading to disconnected and repetitive conversations. This reduces user experience and limits real-world usability. The problem is to build a chatbot that can retain and use past conversation context to provide more meaningful and personalized responses.
+
+Objective
+
+To develop an intelligent chatbot that maintains context across conversations and generates relevant responses based on previous inputs.
+
+Dataset
+
+The project will use:
+
+Sample conversational datasets (custom-created or publicly available)
+User input data during interaction
+Predefined intents and responses for initial training
+
+Algorithm / Approach
+Natural Language Processing (NLP) techniques
+Context tracking using memory (conversation history storage)
+Rule-based + simple machine learning approach
+Optional use of pre-trained models like GPT
+
+Steps:
+1.Take user input
+2.Store conversation history
+3.Analyze intent using NLP
+4.Generate response based on current + past inputs
+
+Tools & Technologies
+Python
+Libraries: pandas, nltk / spaCy
+VS Code for development
+
+Expected Output
+A chatbot that:
+Remembers previous messages
+Responds contextually
+Provides more natural conversations
+
+Example:
+User: My name is Ram
+Later → “What is my name?”
+Bot: “Your name is Ram"

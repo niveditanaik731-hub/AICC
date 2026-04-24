@@ -1,0 +1,31 @@
+### 🎬 Netflix‑like Recommendations with KNN
+- **Idea**: Netflix wants to suggest movies you’ll enjoy.  
+- **How KNN helps**:  
+  1. Each movie is described by features (genre, actors, ratings, etc.).  
+  2. Your watch history is compared with other users.  
+  3. KNN finds the “nearest neighbors” — users most similar to you.  
+  4. The system recommends movies those neighbors liked but you haven’t watched yet.  
+
+👉 In short: *KNN = “find people like you, then suggest what they enjoyed.”*
+
+---
+
+### 🧮 Small Similarity Example
+Let’s imagine 3 students and their favorite genres:
+
+| Student | Action | Comedy | Drama |
+|---------|--------|--------|-------|
+| A       | 5      | 1      | 2     |
+| B       | 4      | 2      | 1     |
+| C       | 1      | 5      | 4     |
+
+- Student A loves **Action** (score 5).  
+- Student B is similar to A (Action 4, Comedy 2).  
+- Student C is very different (Comedy 5, Drama 4).  
+
+Using KNN:  
+- If Student A wants a new recommendation, the algorithm looks at nearest neighbor (Student B).  
+- Since B also liked Action movies, Netflix would recommend similar Action films to A.  
+
+---
+

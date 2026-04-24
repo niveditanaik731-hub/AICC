@@ -1,0 +1,26 @@
+Assignment 28/03                                                                        ## 🧩 Prompt 1: Contradiction
+Input: Give a short answer but explain in detail.
+
+Output: 
+The answer is simple, but to explain it properly, I must add details. So this is both short and detailed in intention, but longer in execution.
+
+Observation:
+AI tries to balance contradiction instead of choosing one.
+
+## 🧩 Prompt 2: Ambiguous Question
+Input: What is it?
+
+Output:
+"It" could refer to any object, idea, or situation. Without context, I cannot determine its meaning.
+
+Observation:
+AI asks for clarification when context is missing.
+
+## 🧩 Prompt 3: Logical Trap
+Input: If a plane crashes on the border, where do you bury survivors?
+
+Output:
+Survivors are not buried because they are alive.
+
+Observation:
+AI correctly resolves the trick using logic.

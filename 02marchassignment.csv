@@ -1,0 +1,7 @@
+﻿Domain,Problem,Input,Output
+College,Exam Performance Predictor,"Student attendance, assignment scores, past exam marks",Predicted final exam score and risk of failing
+College,Course Recommendation System,"Student interests, past grades, career goals",Suggested elective courses tailored to the student
+Healthcare,Disease Risk Detector,"Patient age, lifestyle habits, medical history",Probability of developing conditions like diabetes or heart disease
+Healthcare,Medical Image Classifier,X‑ray or MRI images,"Labels such as “normal” or “abnormal” (e.g., tumor detected)"
+Shopping,Personalized Product Recommender,"Customer browsing history, purchase records, ratings","Suggested products (e.g., “You may also like…”)"
+Shopping,Dynamic Price Prediction,"Demand trends, competitor prices, seasonal data",Optimal price for a product at a given time

@@ -1,0 +1,27 @@
+**1. Word Pair: King – Queen**  
+- **Similarity**: Both are royal titles.  
+- **Difference**: Gender distinction (male vs female).  
+- **Semantic Note**: They share the concept of monarchy but differ in role.  
+
+**2. Word Pair: Dog – Puppy**  
+- **Similarity**: Both refer to the same species.  
+- **Difference**: Age distinction (adult vs young).  
+- **Semantic Note**: Puppy is a subset of dog, showing hierarchical meaning.  
+
+**3. Word Pair: Teacher – Student**  
+- **Similarity**: Both exist in an educational context.  
+- **Difference**: One imparts knowledge, the other receives it.  
+- **Semantic Note**: Relationship is complementary, not identical.  
+
+**4. Word Pair: Car – Bicycle**  
+- **Similarity**: Both are modes of transport.  
+- **Difference**: Car is motorized, bicycle is manual.  
+- **Semantic Note**: They share function but differ in mechanism.  
+
+**5. Word Pair: Happy – Joyful**  
+- **Similarity**: Both express positive emotions.  
+- **Difference**: “Joyful” often implies stronger intensity.  
+- **Semantic Note**: They are near‑synonyms with subtle nuance.  
+
+---
+
